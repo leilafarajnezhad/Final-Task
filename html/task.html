@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/font.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section class="basket continer">
+        <div class="informations__title">
+            <h2>اطلاعات کاربری شما</h2>
+            <form class="user--information">
+                <span>
+                    <p class="user">اطلاعات تحویل گیرنده</p>
+                </span>
+                <div class="contact-us">
+                    
+                    <div class="user--information__detail">
+                        <label for="text-a">نام و نام خانوادگی</label>
+                        <input type="text" name="name" id="text-a">
+                    </div>
+                    <div class="user--information__detail">
+                        <label for="tel-b">شماره تماس گیرنده</label>
+                        <input type="tel" name="name" id="tel-b">
+                    </div>
+                    
+                </div>
+                <span class="informations__address">
+                        <div>
+                            <h4>آدرس تحویل</h4>
+                        </div>
+                        <div class="icon-container">
+                            <span class="icon">
+                                <i class="fa-solid fa-plus"></i>  
+                            </span>
+                            <span class="icon">انتخاب آدرس</span>
+                        </div>
+                </span>
+                <div class="contact-us">
+                    <div class="user--information__detail">
+                        <label for="text-c"> استان  </label>
+                        <input type="text" list="text-c" autocomplete="off">
+                        <datalist id="text-c">
+                            <option data-value="0">تهران</option>
+                            <option data-value="1">شیراز</option>
+                            <option data-value="2">اصفهان</option>
+                            <option data-value="3">تبریز</option>
+                        </datalist>
+                    </div>
+                    <div class="user--information__detail">
+                        <label for="text-d">شهر </label>
+                        <input type="text" list="text-d" autocomplete="off">
+                        <datalist id="text-d">
+                            <option data-value="0">تهران</option>
+                            <option data-value="1">شیراز</option>
+                            <option data-value="2">اصفهان</option>
+                            <option data-value="3">تبریز</option>
+                        </datalist>
+                    </div>
+                </div>
+                <div class="contact-us">
+                    <div class="user--information__detail">
+                        <label for="text-e">پلاک </label>
+                        <input type="text" name="name" id="text-e">
+                    </div>
+                    <div class="user--information__detail">
+                        <label for="number-a">کدپستی</label>
+                        <input type="number"  id="number-a">
+                    </div>
+                </div>
+                <div class="contact-us">
+                    <div class="user--information__detail">
+                        <label for="text-f">نشانی </label>
+                        <textarea id="text-f" cols="78" rows="4"></textarea>
+                    </div>
+                </div>
+                <span class="informations__shiping">
+                        <div>
+                            <h4>انتخاب نحوه ارسال</h4>
+                        </div>
+                        <div class="icon-container">
+                            <span class="icon">
+                                <i class="fa-solid fa-basket-shopping"></i>
+                            </span>
+                            <span class="icon">تعداد محصولات در سبد</span>
+                        </div>
+                </span>
+                <div class="contact-us">
+                    <div class="informations__shiping-detail">
+                        <input type="checkbox" name="name" id="checkbox-a">
+                        <label for="checkbox-a"> تیپاکس با بیمه (1 تا 3 روز کاری) 
+                        <p class="price-shopping"> <strong>45,000 </strong>تومان </p>
+                        </label>
+                    </div>
+                    <div class="informations__shiping-detail">
+                        <input type="checkbox" name="name" id="checkbox-b">
+                        <label for="checkbox-b"> پست پیشتاز (2 تا 5روز کاری)
+                        <p class="price-shopping"> <strong>80,000 </strong>تومان</p>
+                        </label>
+                    </div>
+                </div>
+            </form>
+        </div>
+        <div class="informations__title">
+            <div class="basket--information">
+                <p class="info-title"> <strong>اطلاعات</strong> خرید</p>
+                <div class="product-card card">
+                    <div class="img-container">
+                        <img src="/assets/images/1.avif" alt="">
+                    </div>
+                        <div class="description">
+                            <p>Hugo Just Different</p>
+                            <p>هوگو بوس جاست دیفرنت</p>
+                            <div  class="description-daltile">
+                                <div class="description-price">
+                                    <p>1.550.000 تومان</p>
+                                </div>
+                                <div class="description-icon">
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-plus"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-1"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-trash"></i>                               
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-img">
+                            <p>100 میل</p>
+                        </div>
+                </div>
+                <div class="product-card card">
+                    <div class="img-container">
+                        <img src="/assets/images/2.avif" alt="">
+                    </div>
+                        <div class="description">
+                            <p>Hugo Just Different</p>
+                            <p>هوگو بوس جاست دیفرنت</p>
+                            <div  class="description-daltile">
+                                <div class="description-price">
+                                    <p>1.550.000 تومان</p>
+                                </div>
+                                <div class="description-icon">
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-plus"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-1"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-trash"></i>                               
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-img">
+                            <p>100 میل</p>
+                        </div>
+                </div>
+                <div class="product-card card">
+                    <div class="img-container">
+                        <img src="/assets/images/3.avif" alt="">
+                    </div>
+                        <div class="description">
+                            <p>Hugo Just Different</p>
+                            <p>هوگو بوس جاست دیفرنت</p>
+                            <div  class="description-daltile">
+                                <div class="description-price">
+                                    <p>1.550.000 تومان</p>
+                                </div>
+                                <div class="description-icon">
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-plus"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-1"></i>                               
+                                    </span>
+                                    <span class="icon_card">
+                                        <i class="fa-solid fa-trash"></i>                               
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="description-img">
+                            <p>100 میل</p>
+                        </div>
+                </div>
+                <div class="description_shapping">
+                    <div class="shapping-details">
+                        <p>خرید شما:</p>
+                        <p class="price">1.450.000 تومان</p>
+                        <p>هزینه ارسال :</p>
+                        <p class="price">0 تومان</p>
+                    </div>
+                    <div class="shapping-details-price">
+                        <p>مبلغ قابل پرداخت:</p>
+                        <p class="price">8.450.000 تومان</p>
+                    </div>
+                </div>
+                <div class="description_shapping-pay">
+                    <div class="shapping-details-pay">
+                        <img src="/assets/images/Frame.png" alt="">
+                        <p>پرداخت امن با کارت‌های عضو شتاب از طریق <strong>درگاه زیبال</strong> </p>
+                    </div>
+                </div>
+                <div class="description_shapping-pay-btn">
+                    <button class="btn btn--primary btn--block">پرداخت و خرید محصول</button>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
